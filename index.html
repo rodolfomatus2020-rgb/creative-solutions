@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Solutions | Donde la tecnología encuentra la creatividad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="particles"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">Creative Solutions</div>
+        <div class="nav-links">
+            <a href="#servicios">Servicios</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#equipo">Equipo</a>
+            <a href="#testimonios">Testimonios</a>
+            <a href="#pricing">Precios</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+        <button class="menu-toggle" aria-label="Menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">Donde la tecnología encuentra la creatividad</span>
+            <h1>Soluciones Creativas<br>para la Industria del<br><span class="gradient-text">Entretenimiento</span></h1>
+            <p>Impulsamos agencias de videojuegos, productoras audiovisuales, estudios de animación y editoriales con tecnología innovadora y creatividad sin límites.</p>
+            <div class="hero-cta">
+                <a href="#contacto" class="btn btn-primary">Hablemos</a>
+                <a href="#portfolio" class="btn btn-secondary">Ver Portfolio</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <div class="card-icon">🎮</div>
+                <span>Videojuegos</span>
+            </div>
+            <div class="floating-card card-2">
+                <div class="card-icon">🎬</div>
+                <span>Cine & TV</span>
+            </div>
+            <div class="floating-card card-3">
+                <div class="card-icon">📚</div>
+                <span>Editorial</span>
+            </div>
+            <div class="floating-card card-4">
+                <div class="card-icon">✨</div>
+                <span>Animación</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="services">
+        <div class="section-header">
+            <span class="section-tag">Servicios</span>
+            <h2>Lo que hacemos</h2>
+            <p>Combinamos tecnología de vanguardia con creatividad artística para dar vida a proyectos únicos.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-delay="0">
+                <div class="service-icon">🤖</div>
+                <h3>Inteligencia Artificial</h3>
+                <p>Implementamos soluciones de IA para optimizar procesos creativos, desde generación de assets hasta automatización de flujos de trabajo.</p>
+            </div>
+            <div class="service-card" data-delay="1">
+                <div class="service-icon">🎨</div>
+                <h3>Diseño Digital</h3>
+                <p>Creamos experiencias visuales memorables: UI/UX para videojuegos, portadas, storyboards y conceptos artísticos.</p>
+            </div>
+            <div class="service-card" data-delay="2">
+                <div class="service-icon">⚡</div>
+                <h3>Automatización</h3>
+                <p>Simplificamos pipelines de producción con herramientas personalizadas que aceleran tu workflow.</p>
+            </div>
+            <div class="service-card" data-delay="3">
+                <div class="service-icon">📊</div>
+                <h3>Consultoría Tech</h3>
+                <p>Asesoría estratégica para integrar tecnología innovadora en tus procesos creativos y comerciales.</p>
+            </div>
+            <div class="service-card" data-delay="4">
+                <div class="service-icon">🎯</div>
+                <h3>Desarrollo de Videojuegos</h3>
+                <p>Creamos experiencias interactivas memorables: desde机制 de juego hasta narrativa分支 y diseño de niveles.</p>
+            </div>
+            <div class="service-card" data-delay="5">
+                <div class="service-icon">🌐</div>
+                <h3>Experiencias Digitales</h3>
+                <p>Desarrollamos experiencias inmersivas para web y apps que cautivan y engagean a tu audiencia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <span class="section-tag">Portfolio</span>
+            <h2>Proyectos Destacados</h2>
+            <p> Algunos de los trabajos que hemos realizado para nuestros clientes.</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item large">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #8b5cf6 0%, #4c1d95 100%);">
+                    <span class="portfolio-category">Videojuego</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Neon Warriors</h3>
+                    <p>Desarrollo completo de un action RPG con IA adaptativa para enemigo</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #06b6d4 0%, #164e63 100%);">
+                    <span class="portfolio-category">Audiovisual</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Documental "Cosmos"</h3>
+                    <p>Post-producción y VFX asistidos por IA</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #10b981 0%, #064e3b 100%);">
+                    <span class="portfolio-category">Editorial</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Colección "Mundos"</h3>
+                    <p>Ilustración generativa para saga de libros</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #f59e0b 0%, #78350f 100%);">
+                    <span class="portfolio-category">Animación</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>"Tiny Heroes" Series</h3>
+                    <p>Animación automática de персонажей para TV</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #ec4899 0%, #831843 100%);">
+                    <span class="portfolio-category">App</span>
+                </div>
+                <div class="portfolio-info">
+                    <h3>StoryForge</h3>
+                    <p>App de escritura creativa con IA</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipo" class="team">
+        <div class="section-header">
+            <span class="section-tag">Equipo</span>
+            <h2>Nuestra Gente</h2>
+            <p>Un equipo multidisciplinario de creativos y técnicos apasionados por la innovación.</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-avatar" style="background: linear-gradient(135deg, #8b5cf6, #06b6d4);">👨‍💻</div>
+                <h3>Alex Rivera</h3>
+                <span class="team-role">Director de Tecnología</span>
+                <p>Especialista en IA y machine learning aplicados a creatividad digital.</p>
+            </div>
+            <div class="team-card">
+                <div class="team-avatar" style="background: linear-gradient(135deg, #06b6d4, #10b981);">👩‍🎨</div>
+                <h3>María Chen</h3>
+                <span class="team-role">Directora de Arte</span>
+                <p>Diseñadora con experiencia en videojuegos y animación.</p>
+            </div>
+            <div class="team-card">
+                <div class="team-avatar" style="background: linear-gradient(135deg, #10b981, #f59e0b);">👨‍🎬</div>
+                <h3>Carlos Mendoza</h3>
+                <span class="team-role">Productor Ejecutivo</span>
+                <p>15 años produciendo contenido audiovisual y interactivo.</p>
+            </div>
+            <div class="team-card">
+                <div class="team-avatar" style="background: linear-gradient(135deg, #f59e0b, #ec4899);">👩‍💼</div>
+                <h3>Sofia Laurent</h3>
+                <span class="team-role">CEO & Fundadora</span>
+                <p>Visionaria emprendedora en la intersección de arte y tecnología.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="testimonials">
+        <div class="section-header">
+            <span class="section-tag">Testimonios</span>
+            <h2>Lo que dicen nuestros clientes</h2>
+        </div>
+        <div class="testimonials-slider">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p>"Creative Solutions transformó completamente nuestro pipeline de producción. El equipo de IA que desarrollaron redujo nuestros tiempos de renderizado en un 60%."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">🎮</div>
+                    <div>
+                        <h4>Javier Ruiz</h4>
+                        <span>CEO, Pixel Forge Games</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p>"Su equipo entiende perfectamente la visión artística. El resultado final superó todas nuestras expectativas. Repetiremos sin duda."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">🎬</div>
+                    <div>
+                        <h4>Elena Torres</h4>
+                        <span>Directora, Aurora Films</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p>"La automatización que implementaron nos permitió enfocar nuestra energía en la creatividad. Son verdaderos socios estratégicos."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">📚</div>
+                    <div>
+                        <h4>Roberto Chang</h4>
+                        <span>Fundador, Editorial Nexus</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="section-header">
+            <span class="section-tag">Precios</span>
+            <h2>Planes Flexibles</h2>
+            <p>Elige el plan que mejor se adapte a tus necesidades.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Starter</h3>
+                    <div class="price"><span class="currency">$</span>1,500<span class="period">/mes</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li>✓ Consultoría mensal</li>
+                    <li>✓ 20h de desarrollo</li>
+                    <li>✓ Soporte por email</li>
+                    <li>✓ Reportes quincenales</li>
+                    <li class="disabled">✗ Integraciones avanzadas</li>
+                    <li class="disabled">✗Equipo dedicado</li>
+                </ul>
+                <a href="#contacto" class="btn btn-secondary">Empezar</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="badge-popular">Más popular</div>
+                <div class="pricing-header">
+                    <h3>Professional</h3>
+                    <div class="price"><span class="currency">$</span>3,500<span class="period">/mes</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li>✓ Consultoría semanal</li>
+                    <li>✓ 50h de desarrollo</li>
+                    <li>✓ Soporte prioritario</li>
+                    <li>✓ Reportes semanales</li>
+                    <li>✓ Integraciones avanzadas</li>
+                    <li class="disabled">✗ Equipo dedicado</li>
+                </ul>
+                <a href="#contacto" class="btn btn-primary">Empezar</a>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <h3>Enterprise</h3>
+                    <div class="price"><span class="currency">$</span>7,000<span class="period">/mes</span></div>
+                </div>
+                <ul class="pricing-features">
+                    <li>✓ Consultoría daily</li>
+                    <li>✓ Horas ilimitadas</li>
+                    <li>✓ Soporte 24/7</li>
+                    <li>✓ Reportes daily</li>
+                    <li>✓ Integraciones avanzadas</li>
+                    <li>✓ Equipo dedicado</li>
+                </ul>
+                <a href="#contacto" class="btn btn-secondary">Empezar</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="section-header">
+            <span class="section-tag">FAQ</span>
+            <h2>Preguntas Frecuentes</h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Cómo inicio un proyecto con ustedes?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Simplemente contáctanos a través del formulario oEmail. Scheduleamos una llamada gratuita para entender tu visión y necesidades. En 48 horas te enviaremos una propuesta detallada.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Cuánto tiempo toma un proyecto típico?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Depende de la complejidad. Un proyecto de automatización simple toma 2-4 semanas. Desarrollo de videojuegos o producción audiovisual puede tomar 2-6 meses. Te damos un timeline preciso en la propuesta inicial.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Trabajan con startups o solo empresas grandes?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Trabajamos con empresas de todos los tamaños. Tenemos planes diseñados específicamente para startups y proyectos pequeños, hasta soluciones enterprise para grandes productoras.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Qué tecnologías usan?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Usamos las tecnologías más actuales: Python, TensorFlow, PyTorch para IA, Unity y Unreal para videojuegos, React y Node.js para web, y las mejores herramientas de automatización como Zapier, Make y custom solutions.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Ofrecen mantenimiento posterior?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Sí, todos nuestros proyectos incluyen 3 meses de soporte gratuito. Después puedes optar por uno de nuestros planes de mantenimiento mensual que incluyen actualizaciones, parches de seguridad y mejoras continuas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="industrias" class="industries">
+        <div class="section-header">
+            <span class="section-tag">Industrias</span>
+            <h2>Sectores que transformamos</h2>
+        </div>
+        <div class="industries-grid">
+            <div class="industry-card" data-delay="0">
+                <div class="industry-icon">🎮</div>
+                <h3>Agencias de Videojuegos</h3>
+                <ul>
+                    <li>Desarrollo de NPCs inteligentes</li>
+                    <li>Generación procedural de contenido</li>
+                    <li>QA automatizado con IA</li>
+                    <li>Personalización de experiencia</li>
+                </ul>
+            </div>
+            <div class="industry-card" data-delay="1">
+                <div class="industry-icon">🎬</div>
+                <h3>Productoras Audiovisuales</h3>
+                <ul>
+                    <li>Edición asistida por IA</li>
+                    <li>Script writing y análisis</li>
+                    <li>VFX enhanced</li>
+                    <li>Previsualización</li>
+                </ul>
+            </div>
+            <div class="industry-card" data-delay="2">
+                <div class="industry-icon">🎬</div>
+                <h3>Estudios de Animación</h3>
+                <ul>
+                    <li>Animación automática de rigs</li>
+                    <li>Generación de layouts</li>
+                    <li>Colorización IA</li>
+                    <li>Optimización de render</li>
+                </ul>
+            </div>
+            <div class="industry-card" data-delay="3">
+                <div class="industry-icon">📚</div>
+                <h3>Editoriales</h3>
+                <ul>
+                    <li>Ilustración generativa</li>
+                    <li>Adaptación a formatos digitales</li>
+                    <li>Marketing automation</li>
+                    <li>Análisis de tendencias</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="cta-content">
+            <h2>¿Listo para transformar tu proyecto?</h2>
+            <p>Hablemos sobre cómo podemos llevar tu visión al siguiente nivel.</p>
+            <a href="#contacto" class="btn btn-primary">Iniciar Conversación</a>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact">
+        <div class="section-header">
+            <span class="section-tag">Contacto</span>
+            <h2>Conectemos</h2>
+            <p>Cuéntanos sobre tu proyecto y juntos exploraremos las mejores soluciones.</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="company">Empresa</label>
+                    <input type="text" id="company" name="company" placeholder="Tu empresa">
+                </div>
+                <div class="form-group">
+                    <label for="budget">Presupuesto</label>
+                    <select id="budget" name="budget">
+                        <option value="">Selecciona un rango</option>
+                        <option value="starter">$1,000 - $3,000</option>
+                        <option value="professional">$3,000 - $5,000</option>
+                        <option value="enterprise">$5,000 - $10,000</option>
+                        <option value="custom">$10,000+</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="message">Mensaje</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Creative Solutions</h3>
+                <p>Innovación creativa para la industria del entretenimiento.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Servicios</h4>
+                    <a href="#servicios">Inteligencia Artificial</a>
+                    <a href="#servicios">Diseño Digital</a>
+                    <a href="#servicios">Automatización</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Empresa</h4>
+                    <a href="#equipo">Equipo</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Creative Solutions. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <div class="notification" id="notification">
+        <span id="notificationText"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
